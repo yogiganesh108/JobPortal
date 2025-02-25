@@ -6,18 +6,27 @@ function SignUpBox({ onClose, onOpenLoginBox }) {
   // State variables to store input values
   const [fullName, setFullName] = useState("");
   const [password, setPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
   const [email, setEmail] = useState("");
   const [role, setRole] = useState("");
 
   // Handle input changes
   const handleFullNameChange = (e) => setFullName(e.target.value);
   const handlePasswordChange = (e) => setPassword(e.target.value);
+  const handleConfirmPasswordChange = (e) => setConfirmPassword(e.target.value);
   const handleEmailChange = (e) => setEmail(e.target.value);
   const handleRoleChange = (e) => setRole(e.target.value);
 
   // Handle form submission
   const userRegistration = (e) => {
     e.preventDefault();
+
+    // Check if passwords match
+    if (password !== confirmPassword) {
+      alert("Passwords do not match!");
+      return;
+    }
+
     const data = JSON.stringify({
       fullname: fullName,
       email: email,
@@ -148,6 +157,8 @@ function SignUpBox({ onClose, onOpenLoginBox }) {
             placeholder="ReEnter Password"
             id="confirmpassword"
             name="confirmpassword"
+            value={confirmPassword}
+            onChange={handleConfirmPasswordChange}
             required
           />
         </div>
