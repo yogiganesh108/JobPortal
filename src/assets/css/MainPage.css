@@ -63,17 +63,18 @@ html, body {
 }
 
 .input-with-icon {
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 10px 19px rgba(0, 0, 0, 0.1);
   background-image: url('/ICONS/searchicon.png'); /* Replace with your image path */
   background-repeat: no-repeat;
   background-position: 10px center;
   padding-left: 40px;
   padding-bottom: 5px;
   padding-top: 5px;
-  height: 30px;
+  height: 100%;
   border: 1px solid #ccc;
   border-radius: 10px;
   margin-bottom: 10px;
+  
 }
 
 .input-with-icon-location {
@@ -85,12 +86,11 @@ html, body {
   padding-left: 40px; /* Adjust based on the image size */
   padding-bottom: 5px;
   padding-top: 5px;
-  height: 30px;
+  height: 100%;
   border: 1px solid #ccc;
   border-radius: 10px;
   margin-bottom: 10px;
 }
-
 .footer {
   background-color: #f8f9fa;
   padding: 2px;
@@ -114,8 +114,8 @@ html, body {
 }
 
 .social-media img {
-  width: 30px;
-  height: 30px;
+  width: 20px;
+  height: 20px;
   margin: 0px;
 }
 

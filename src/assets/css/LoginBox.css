@@ -67,3 +67,54 @@ form button{
 form button:hover {
   transform: scale(1.05);
 }
+
+.signup-button {
+  border: none;
+  background: blue;
+  color: white;
+  cursor: pointer;
+  width: 50%;
+  height: 40px;
+  border-radius: 30px;
+  
+}
+
+.signup-button:hover {
+  background: blue;
+  border: 2px solid green;
+  color: white;
+}
+.login-signup-button:hover {
+
+  border: 2px solid blue;
+  
+}
+.login-signup-button{
+  border: none;
+  background:white;
+  color: blue;
+  cursor: pointer;
+  width: 50%;
+  height: 40px;
+  border-radius: 30px;
+  font-weight: bold;
+ 
+
+}
+
+
+.login-button {
+  border: none;
+  background: white;
+  color: blue;
+  cursor: pointer;
+  width: 50%;
+  height: 40px;
+  border-radius: 30px;
+  font-weight: bold;
+ 
+}
+
+.login-button:hover {
+  border: 2px solid blue;
+}

@@ -75,30 +75,12 @@ function SignUpBox({ onClose, onOpenLoginBox }) {
         }}
       >
         <button
-          style={{
-            border: "none",
-            background: "blue",
-            color: "white",
-            cursor: "pointer",
-            width: "50%",
-            height: "40px",
-            borderRadius: "30px",
-          }}
+         className="login-button"
           onClick={onOpenLoginBox}
         >
           Login
         </button>
-        <button
-          style={{
-            border: "none",
-            background: "white",
-            color: "blue",
-            cursor: "pointer",
-            width: "50%",
-            height: "40px",
-            borderRadius: "30px",
-          }}
-        >
+        <button className="signup-button">
           Sign Up
         </button>
       </div>
@@ -133,9 +115,9 @@ function SignUpBox({ onClose, onOpenLoginBox }) {
           </label>
           <select id="Role" name="Role" value={role} onChange={handleRoleChange}>
             <option value="0">Select</option>
-            <option value="Admin">Admin</option>
-            <option value="JobSeeker">Job Seeker</option>
-            <option value="Employer">Employer</option>
+            <option value="1">Admin</option>
+            <option value="2">Job Seeker</option>
+            <option value="3">Employer</option>
           </select>
         </div>
         <div>

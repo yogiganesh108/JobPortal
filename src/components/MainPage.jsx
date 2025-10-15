@@ -46,11 +46,11 @@ function MainPage({ onOpenLoginBox }) {
           </div>
         </main>
         <footer className="footer">
-          <div>
-            <div>
+          <div className="social-media">
+            <div className="*:flex justify-between items-center pt-2 pb-2">
               <p>Copyright @2024, All rights reserved</p>
             </div>
-            <div className="social-media">
+            <div className="flex justify-center items-center gap-2">
               <img src="/ICONS/facebook.png" alt="facebook" />
               <img src="/ICONS/twitter.png" alt="twitter" />
               <img src="/ICONS/linkedin.png" alt="linkedin" />

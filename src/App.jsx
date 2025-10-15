@@ -5,6 +5,12 @@ import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import MainPage from "./components/MainPage";
 import LoginBox from "./components/LoginBox";
 import SignUpBox from "./components/SignUpBox";
+import Dashboard from "./components/Dashboard";
+import JobSearch from "./components/JobSearch";
+import JobPosting from "./components/JobPosting";
+import Profile from "./components/Profile";
+import ProfileForm from "./components/ProfileForm";
+
 
 function App() {
   const [isLoginBoxVisible, setIsLoginBoxVisible] = useState(false);
@@ -30,7 +36,7 @@ function App() {
   };
   // userRegistration(){
   //   let fullName=document.getElementById("name");
-  //   let 
+  //   let
   // }
 
   return (
@@ -42,6 +48,14 @@ function App() {
               path="/"
               element={<MainPage onOpenLoginBox={handleOpenLoginBox} />}
             />
+            <Route path="/dashboard" element={<Dashboard />}>
+              {/* Nested routes */}
+              <Route path="jobposting" element={<JobPosting />} />
+              <Route path="jobsearch" element={<JobSearch />} />
+              <Route path="myprofile" element={<Profile />} />
+              {/* Corrected route to handle the dynamic userId parameter */}
+              <Route path="profile-form" element={<ProfileForm />} />
+            </Route>
           </Routes>
         </div>
       </Router>
@@ -51,7 +65,12 @@ function App() {
           onOpenSignUpBox={handleOpenSignUpBox}
         />
       )}
-      {isSignUpBoxVisible && <SignUpBox onClose={handleCloseSignUpBox} onOpenLoginBox={handleOpenLoginBox}/>}
+      {isSignUpBoxVisible && (
+        <SignUpBox
+          onClose={handleCloseSignUpBox}
+          onOpenLoginBox={handleOpenLoginBox}
+        />
+      )}
       {isBoxVisible && <div className="overlay"></div>}
     </>
   );
